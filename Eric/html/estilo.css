@@ -1,0 +1,53 @@
+*{
+    margin: 0px;
+}
+body {
+        background-color: #bcdeec;
+        font-family: Arial, sans-serif;
+}
+
+header{
+    background-color: #000000;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px; /* coloca um espaçamento interno */
+}
+
+/* Trabalhando com classe*/
+.noticia-principal{
+    background-color: #ffffff;
+    border: 10px solid #9b9999;
+    padding: 15px;
+    margin: 20px;
+}
+
+img{
+    max-width: 100%;
+}
+
+nav{
+    display: flex;
+    justify-content: center;
+    background-color: #363636;
+}
+
+nav ul{
+    list-style: none; /* tiro as bolinhas da lista*/
+    display: flex; /*Opções do link lado  a lado*/
+    text-align: center;
+}
+
+nav li{
+    margin: 10px;
+}
+
+nav a{
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+}
+nav a:hover{
+    color: #b6b5b5;
+    text-decoration: underline;
+}
+
